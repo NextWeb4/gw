@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-07-22T17:15:42.503Z",
+  "generatedAt": "2026-12-07T13:12:10.731Z",
   "author": "HaoXiangHwang",
   "email": "Rays688888@Gmail.com",
   "website": "https://nextweb4.github.io/",
@@ -240,10 +240,10 @@
     {
       "id": "gb-t-9704-2012",
       "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F3CC9BEF482524C895FDA7A08BB4A70E",
-      "sha256": "ff9acc724940a7fd4a55ddea4a33cbd1abdc36061dcc11806088947e71d46412",
-      "retrievedAt": "2026-07-22T17:15:42.501Z",
+      "sha256": "8037b54941c8bbea19c251ecf253de7a2466d9b989b8ede82d4e15e8be6034b5",
+      "retrievedAt": "2026-12-07T13:12:10.731Z",
       "contentType": "text/html;charset=utf-8",
-      "bytes": 24116
+      "bytes": 24118
     }
   ]
 }

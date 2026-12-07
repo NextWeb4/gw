@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-07-22T17:15:42.501Z",
+  "updatedAt": "2026-12-07T13:12:10.731Z",
   "snapshots": [
     {
       "id": "gb-t-9704-2012",
@@ -8,10 +8,10 @@
       "kind": "official-standard",
       "mode": "metadata-and-approved-extract",
       "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F3CC9BEF482524C895FDA7A08BB4A70E",
-      "retrievedAt": "2026-07-22T17:15:42.501Z",
-      "sha256": "ff9acc724940a7fd4a55ddea4a33cbd1abdc36061dcc11806088947e71d46412",
+      "retrievedAt": "2026-12-07T13:12:10.731Z",
+      "sha256": "8037b54941c8bbea19c251ecf253de7a2466d9b989b8ede82d4e15e8be6034b5",
       "contentType": "text/html;charset=utf-8",
-      "bytes": 24116
+      "bytes": 24118
     }
   ]
 }
